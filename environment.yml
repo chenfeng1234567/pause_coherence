@@ -1,0 +1,14 @@
+name: pause_coherence
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.9
+  - numpy
+  - pandas
+  - scikit-learn
+  - scipy
+  - matplotlib
+  - pip:
+    - tsfresh>=0.19.0
+    - coherencecalculator>=0.1.26
