@@ -29,11 +29,11 @@ This package implements Leave-One-Subject-Out (LOSO) cross-validation for predic
 ## Installation
 
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/chenfeng1234567/pause_coherence
 cd pause_coherence
 
 # Install dependencies
-pip install -r requirement.txt
+pip install -r requirements.txt
 
 # Or use conda
 conda env create -f environment.yml
